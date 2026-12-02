@@ -1954,6 +1954,26 @@
    ],
    "published_at": "2026-12-02 20:23:02",
    "data_last": "2026321",
+   "hit": true,
+   "num": "784",
+   "tail": 9,
+   "hit2": true,
+   "hit3": false
+  },
+  {
+   "issue": "2026323",
+   "kill": 6,
+   "top3": [
+    6,
+    0,
+    4
+   ],
+   "top2": [
+    6,
+    0
+   ],
+   "published_at": "2026-12-02 22:12:55",
+   "data_last": "2026322",
    "hit": null,
    "num": null,
    "tail": null
