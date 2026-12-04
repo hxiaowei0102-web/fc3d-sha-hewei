@@ -1994,6 +1994,26 @@
    ],
    "published_at": "2026-12-04 00:24:02",
    "data_last": "2026323",
+   "hit": true,
+   "num": "223",
+   "tail": 7,
+   "hit2": true,
+   "hit3": true
+  },
+  {
+   "issue": "2026325",
+   "kill": 1,
+   "top3": [
+    1,
+    2,
+    6
+   ],
+   "top2": [
+    1,
+    2
+   ],
+   "published_at": "2026-12-05 05:53:48",
+   "data_last": "2026324",
    "hit": null,
    "num": null,
    "tail": null
