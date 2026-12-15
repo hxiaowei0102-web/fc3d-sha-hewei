@@ -2194,6 +2194,26 @@
    ],
    "published_at": "2026-12-14 12:54:10",
    "data_last": "2026333",
+   "hit": true,
+   "num": "953",
+   "tail": 7,
+   "hit2": true,
+   "hit3": true
+  },
+  {
+   "issue": "2026335",
+   "kill": 6,
+   "top3": [
+    6,
+    2,
+    8
+   ],
+   "top2": [
+    6,
+    2
+   ],
+   "published_at": "2026-12-15 19:16:05",
+   "data_last": "2026334",
    "hit": null,
    "num": null,
    "tail": null
