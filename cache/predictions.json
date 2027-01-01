@@ -2557,6 +2557,24 @@
    "hit": null,
    "num": null,
    "tail": null
+  },
+  {
+   "issue": "2027002",
+   "kill": 2,
+   "top3": [
+    2,
+    7,
+    8
+   ],
+   "top2": [
+    2,
+    7
+   ],
+   "published_at": "2027-01-02 05:13:48",
+   "data_last": "2027001",
+   "hit": null,
+   "num": null,
+   "tail": null
   }
  ]
 }
